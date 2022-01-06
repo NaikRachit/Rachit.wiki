@@ -4,8 +4,8 @@
 |Address|Aversa,Ankola
 Uttara Kannada|
 Hobbies|Listening music,Dancing|
-https://images.app.goo.gl/iSyDTnnFEY8vqenV9
 |Team members|
 |Name|Sindhu|
 |Roll no|1663|
+https://photos.app.goo.gl/sStTidfZoAeQw6RH7
 
