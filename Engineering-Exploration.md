@@ -1,4 +1,4 @@
-![](https://photos.app.goo.gl/sStTidfZoAeQw6RH7)|Name|Rachit Ravi Naik|
+|Name|Rachit Ravi Naik|
 |----|----------------|
 |Roll No|1659|
 |Address|Aversa,Ankola
